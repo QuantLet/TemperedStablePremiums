@@ -1,0 +1,15 @@
+Name of Quantlet: TSPfit
+
+Published in: 'Stable and Tempered Stable Log-Severity Models for Computing Insurance Premiums'
+
+Description: 'Estimates alpha-stable models for the log of the Danish fire insurance losses by the McCulloch quantile method, the Kogon-Williams regression and a threshold-conditional empirical characteristic function criterion. Computes the stable density by FFT inversion, simulates limited payments by Monte Carlo and computes premiums under eight actuarial principles, compared with the truncated lognormal model and empirical premiums. Also fits the stable law to the raw losses and runs a Monte Carlo study of the estimators.'
+
+Keywords: 'alpha-stable, stable distribution, McCulloch, Kogon-Williams, characteristic function, FFT, Monte Carlo, insurance premium, premium principle, heavy tails, Danish fire losses, lognormal'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Mon, 07 Dec 2026'
+
+Datafile: 'danish.csv'
+
+Output: 'fig_fit.png, fig_limit.png, results.json'

@@ -1,0 +1,15 @@
+Name of Quantlet: TSPbootstrap
+
+Published in: 'Stable and Tempered Stable Log-Severity Models for Computing Insurance Premiums'
+
+Description: 'Nonparametric bootstrap (500 replicates, parallel) of the log-stable, log-tempered-stable and truncated lognormal severity models for the Danish fire insurance losses. Each replicate re-estimates all models and recomputes premiums under eight actuarial principles for fixed payment limits. Produces bootstrap intervals for parameters and premiums and the bootstrap distribution of the tail index. Requires results.json, results_tempered_final.json and results_tempered_profile.json from TSPfit and TSPtempered.'
+
+Keywords: 'bootstrap, confidence interval, tempered stable, alpha-stable, tail index, Hill estimator, insurance premium, premium principle, parameter uncertainty, Danish fire losses'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Mon, 07 Dec 2026'
+
+Datafile: 'danish.csv, results.json, results_tempered_final.json, results_tempered_profile.json'
+
+Output: 'fig_boot_lambda.png, fig_boot_premiums.png, bootstrap.json'
